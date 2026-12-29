@@ -182,4 +182,6 @@ Deploy the **Backend** and **Frontend** as two separate services on Render:
    - **Source**: `/*`
    - **Destination**: `/index.html`
    - **Action**: `Rewrite`
-5. Deploy and verify the live site.
+#### Deployement links
+frontend-https://fsd3-mt2-frontend-avpg.onrender.com
+backend-https://fsd3-mt2-1-wmt8.onrender.com
